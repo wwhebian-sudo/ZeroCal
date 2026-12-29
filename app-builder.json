@@ -1,0 +1,23 @@
+{
+  "name": "zerocal",
+  "displayName": "ZeroCal",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "license": "MIT",
+  "entry": "/usr/share/APPLaunch/applications/zerocal.desktop",
+  "icon": "assets/zerocal.png",
+  "store": {
+    "title": "ZeroCal",
+    "summary": "Bilingual iOS-style Weather, Perpetual Calendar, Almanac, Countdowns & StandBy Clock for CardputerZero.",
+    "categories": ["System Tools", "Lifestyle"],
+    "share_code": "ZCAL",
+    "screenshots": [
+      "screenshots/01_weather.png",
+      "screenshots/02_forecast.png",
+      "screenshots/03_calendar.png",
+      "screenshots/04_almanac.png",
+      "screenshots/05_events.png",
+      "screenshots/06_standby.png"
+    ]
+  }
+}
